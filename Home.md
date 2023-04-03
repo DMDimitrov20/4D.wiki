@@ -3,7 +3,7 @@
 <hr>
 Hello! You are now watching the wiki of team 4D. Below you can learn more about us.<br><br>Content:
 <ul>
-    <li><a href="">About</a></li>
+    <li><a href="https://github.com/DMDimitrov20/4D/wiki/About">About</a></li>
         <ul>
           <li>Team</li>
         </ul>
@@ -11,7 +11,7 @@ Hello! You are now watching the wiki of team 4D. Below you can learn more about 
 </ul>
 <ul>
     </li>
-    <li><a href="">Help</a></li>
+    <li><a href="https://github.com/DMDimitrov20/4D/wiki/Help">Help</a></li>
 </ul>
     
 
